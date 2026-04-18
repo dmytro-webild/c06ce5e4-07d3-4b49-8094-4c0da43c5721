@@ -50,7 +50,7 @@ export default function LandingPage() {
       background={{
         variant: "plain"}}
       logoText="Black Power Roofing"
-      description="Power. Protection. Prestige Roofing. Premium roofing solutions built to last decades — not years."
+      description="Power. Protection. Prestige Roofing. Stop compromising—get premium roofing solutions built to protect your property investment for the long term."
       buttons={[
         {
           text: "Get a Free Quote",          href: "#contact"},
