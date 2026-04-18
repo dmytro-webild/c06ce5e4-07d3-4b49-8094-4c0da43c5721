@@ -33,21 +33,13 @@ export default function LandingPage() {
       <NavbarStyleCentered
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "About",
-          id: "about",
-        },
+          name: "About",          id: "about"},
         {
-          name: "Services",
-          id: "services",
-        },
+          name: "Services",          id: "services"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="Black Power Roofing"
     />
@@ -56,19 +48,14 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroLogoBillboard
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       logoText="Black Power Roofing"
       description="Power. Protection. Prestige Roofing. Premium roofing solutions built to last decades — not years."
       buttons={[
         {
-          text: "Get a Free Quote",
-          href: "#contact",
-        },
+          text: "Get a Free Quote",          href: "#contact"},
         {
-          text: "Call Now",
-          href: "tel:+10000000000",
-        },
+          text: "Call Now",          href: "tel:+10000000000"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/rows-seats_1398-4403.jpg"
       imageAlt="Luxury roofing installation"
@@ -81,14 +68,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "Fully Licensed & Insured",
-        "10+ Years Experience",
-        "Premium Materials Only",
-        "5-Star Customer Satisfaction",
-        "Advanced Waterproofing",
-        "Elite Workmanship",
-        "RDX Certified Solutions",
-      ]}
+        "Fully Licensed & Insured",        "10+ Years Experience",        "Premium Materials Only",        "5-Star Customer Satisfaction",        "Advanced Waterproofing",        "Elite Workmanship",        "RDX Certified Solutions"]}
       title="Why Trust Us"
       description="Backed by RDX Roofing Solutions, we guarantee top-tier service."
     />
@@ -99,9 +79,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Built Different. Built to Last."
       description={[
-        "Black Power Roofing was created to redefine roofing standards. We don't do quick fixes — we deliver long-term protection with precision craftsmanship.",
-        "Backed by RDX Roofing Solutions, our team combines experience, strength, and attention to detail to give your property a roof that performs and impresses.",
-      ]}
+        "Black Power Roofing was created to redefine roofing standards. We don't do quick fixes — we deliver long-term protection with precision craftsmanship.",        "Backed by RDX Roofing Solutions, our team combines experience, strength, and attention to detail to give your property a roof that performs and impresses."]}
     />
   </div>
 
@@ -112,26 +90,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          id: "s1",
-          title: "Roofing Installation",
-          description: "Luxury-grade roofing systems for residential and commercial buildings.",
-          tag: "New Install",
-          imageSrc: "http://img.b2bpic.net/free-photo/light-wood-wall-design_53876-75115.jpg",
-        },
+          id: "s1",          title: "Roofing Installation",          description: "Luxury-grade roofing systems for residential and commercial buildings.",          tag: "New Install",          imageSrc: "http://img.b2bpic.net/free-photo/light-wood-wall-design_53876-75115.jpg"},
         {
-          id: "s2",
-          title: "Roof Repairs",
-          description: "Fast, reliable, no-compromise repairs that ensure lasting protection.",
-          tag: "Repairs",
-          imageSrc: "http://img.b2bpic.net/free-photo/worker-uniform-against-backdrop-agri-buildings_146671-19122.jpg",
-        },
+          id: "s2",          title: "Roof Repairs",          description: "Fast, reliable, no-compromise repairs that ensure lasting protection.",          tag: "Repairs",          imageSrc: "http://img.b2bpic.net/free-photo/worker-uniform-against-backdrop-agri-buildings_146671-19122.jpg"},
         {
-          id: "s3",
-          title: "Waterproofing",
-          description: "Advanced sealing systems to protect against the harshest weather conditions.",
-          tag: "Protection",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hyaluronic-acid-tratment_23-2149286719.jpg",
-        },
+          id: "s3",          title: "Waterproofing",          description: "Advanced sealing systems to protect against the harshest weather conditions.",          tag: "Protection",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hyaluronic-acid-tratment_23-2149286719.jpg"},
       ]}
       title="Our Expert Services"
       description="Comprehensive roofing solutions designed for durability and aesthetic excellence."
@@ -146,20 +109,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       metrics={[
         {
-          id: "m1",
-          value: "100%",
-          description: "Elite Workmanship Standards",
-        },
+          id: "m1",          value: "100%",          description: "Elite Workmanship Standards"},
         {
-          id: "m2",
-          value: "50+",
-          description: "Premium Material Options",
-        },
+          id: "m2",          value: "50+",          description: "Premium Material Options"},
         {
-          id: "m3",
-          value: "24/7",
-          description: "Professional Crew Support",
-        },
+          id: "m3",          value: "24/7",          description: "Professional Crew Support"},
       ]}
       title="Why Clients Choose Us"
       description="We don't just install roofs — we secure your investment with absolute precision."
@@ -174,53 +128,23 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",
-          brand: "Installation",
-          name: "Luxury Transformation",
-          price: "Featured",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-geometric-abstract-twist-background_1048-17253.jpg",
-        },
+          id: "p1",          brand: "Installation",          name: "Luxury Transformation",          price: "Featured",          rating: 5,
+          reviewCount: "120",          imageSrc: "http://img.b2bpic.net/free-photo/3d-geometric-abstract-twist-background_1048-17253.jpg"},
         {
-          id: "p2",
-          brand: "Detailing",
-          name: "Craftsmanship",
-          price: "Featured",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/photo-wood-texture-pattern_58702-13126.jpg",
-        },
+          id: "p2",          brand: "Detailing",          name: "Craftsmanship",          price: "Featured",          rating: 5,
+          reviewCount: "95",          imageSrc: "http://img.b2bpic.net/free-photo/photo-wood-texture-pattern_58702-13126.jpg"},
         {
-          id: "p3",
-          brand: "Exterior",
-          name: "Charcoal Modern",
-          price: "Featured",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-shot-lamp-hanging-inside-building-with-glass-ceiling_181624-11469.jpg",
-        },
+          id: "p3",          brand: "Exterior",          name: "Charcoal Modern",          price: "Featured",          rating: 5,
+          reviewCount: "110",          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-shot-lamp-hanging-inside-building-with-glass-ceiling_181624-11469.jpg"},
         {
-          id: "p4",
-          brand: "Inspection",
-          name: "Tech Assessment",
-          price: "Featured",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/construction-worker-doing-his-job-with-belt_23-2149343658.jpg",
-        },
+          id: "p4",          brand: "Inspection",          name: "Tech Assessment",          price: "Featured",          rating: 5,
+          reviewCount: "85",          imageSrc: "http://img.b2bpic.net/free-photo/construction-worker-doing-his-job-with-belt_23-2149343658.jpg"},
         {
-          id: "p5",
-          brand: "Management",
-          name: "Planning Phase",
-          price: "Featured",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg",
-        },
+          id: "p5",          brand: "Management",          name: "Planning Phase",          price: "Featured",          rating: 5,
+          reviewCount: "70",          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg"},
         {
-          id: "p6",
-          brand: "Aerial",
-          name: "Completed View",
-          price: "Featured",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/storage-house-with-cloudy-blue-sky-background_181624-16836.jpg",
-        },
+          id: "p6",          brand: "Aerial",          name: "Completed View",          price: "Featured",          rating: 5,
+          reviewCount: "130",          imageSrc: "http://img.b2bpic.net/free-photo/storage-house-with-cloudy-blue-sky-background_181624-16836.jpg"},
       ]}
       title="Our Work"
       description="See the precision and quality behind every Black Power Roofing installation."
@@ -235,25 +159,15 @@ export default function LandingPage() {
       author="Sarah J., Residential Client"
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/portrait-young-female-dentist-dentistry-concept-dental-treatment_169016-67170.jpg",
-          alt: "Client",
-        },
+          src: "http://img.b2bpic.net/free-photo/portrait-young-female-dentist-dentistry-concept-dental-treatment_169016-67170.jpg",          alt: "Client"},
         {
-          src: "http://img.b2bpic.net/free-photo/portrait-fashionable-well-dressed-man-with-beard-posing-outdoors_1328-3267.jpg",
-          alt: "Client",
-        },
+          src: "http://img.b2bpic.net/free-photo/portrait-fashionable-well-dressed-man-with-beard-posing-outdoors_1328-3267.jpg",          alt: "Client"},
         {
-          src: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg",
-          alt: "Client",
-        },
+          src: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg",          alt: "Client"},
         {
-          src: "http://img.b2bpic.net/free-photo/handsome-welldressed-arabian-man-smoke-cigar-with-glass-whiskey-balcony-pub_627829-5920.jpg",
-          alt: "Client",
-        },
+          src: "http://img.b2bpic.net/free-photo/handsome-welldressed-arabian-man-smoke-cigar-with-glass-whiskey-balcony-pub_627829-5920.jpg",          alt: "Client"},
         {
-          src: "http://img.b2bpic.net/free-photo/man-looking-away-while-going-upstairs-with-coffee_171337-19937.jpg",
-          alt: "Client",
-        },
+          src: "http://img.b2bpic.net/free-photo/man-looking-away-while-going-upstairs-with-coffee_171337-19937.jpg",          alt: "Client"},
       ]}
       ratingAnimation="slide-up"
       avatarsAnimation="slide-up"
@@ -266,20 +180,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "q1",
-          title: "Do you offer warranties?",
-          content: "Yes, we provide industry-leading warranties on all roofing installations.",
-        },
+          id: "q1",          title: "Do you offer warranties?",          content: "Yes, we provide industry-leading warranties on all roofing installations."},
         {
-          id: "q2",
-          title: "How long does a job take?",
-          content: "Most residential projects are completed within 3-5 days depending on the size.",
-        },
+          id: "q2",          title: "How long does a job take?",          content: "Most residential projects are completed within 3-5 days depending on the size."},
         {
-          id: "q3",
-          title: "Are you licensed?",
-          content: "Fully licensed, insured, and certified by RDX Roofing Solutions.",
-        },
+          id: "q3",          title: "Are you licensed?",          content: "Fully licensed, insured, and certified by RDX Roofing Solutions."},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/man-working-roof-with-drill_23-2148748770.jpg"
       title="Frequently Asked Questions"
@@ -292,20 +197,15 @@ export default function LandingPage() {
       <ContactCTA
       useInvertedBackground={true}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       tag="Get A Quote"
       title="Ready to Upgrade Your Roof?"
       description="Limited project slots available each month. Secure your property's future today."
       buttons={[
         {
-          text: "Request Quote",
-          href: "#",
-        },
+          text: "Request Quote",          href: "#"},
         {
-          text: "Call Now",
-          href: "tel:+10000000000",
-        },
+          text: "Call Now",          href: "tel:+10000000000"},
       ]}
     />
   </div>
